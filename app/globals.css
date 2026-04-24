@@ -1,26 +1,244 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+* {
+  box-sizing: border-box;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html,
+body,
+#__next {
+  height: 100%;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+/* Markdown prose for assistant messages */
+.prose-dark h1,
+.prose-dark h2,
+.prose-dark h3 {
+  color: #f4f4f5;
+  font-weight: 600;
+  margin-top: 1.25em;
+  margin-bottom: 0.5em;
+}
+
+.prose-dark h1 { font-size: 1.25rem; }
+.prose-dark h2 { font-size: 1.1rem; }
+.prose-dark h3 { font-size: 1rem; }
+
+.prose-dark p {
+  margin-bottom: 0.75em;
+  line-height: 1.65;
+}
+
+.prose-dark p:last-child {
+  margin-bottom: 0;
+}
+
+.prose-dark ul,
+.prose-dark ol {
+  margin: 0.5em 0 0.75em 1.25em;
+}
+
+.prose-dark li {
+  margin-bottom: 0.25em;
+  line-height: 1.6;
+}
+
+.prose-dark strong {
+  color: #f4f4f5;
+  font-weight: 600;
+}
+
+.prose-dark code {
+  background: #27272a;
+  border: 1px solid #3f3f46;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.875em;
+  font-family: ui-monospace, monospace;
+  color: #a78bfa;
+}
+
+.prose-dark pre {
+  background: #18181b;
+  border: 1px solid #3f3f46;
+  border-radius: 6px;
+  padding: 1em;
+  overflow-x: auto;
+  margin: 0.75em 0;
+}
+
+.prose-dark pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #d4d4d8;
+  font-size: 0.875em;
+}
+
+.prose-dark blockquote {
+  border-left: 3px solid #7c3aed;
+  padding-left: 1em;
+  margin-left: 0;
+  color: #a1a1aa;
+  font-style: italic;
+}
+
+.prose-dark hr {
+  border-color: #3f3f46;
+  margin: 1em 0;
+}
+
+/* ── Print styles for document export ── */
+@media print {
+  body > * { display: none !important; }
+  #print-content { display: block !important; }
+
+  #print-content {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 11pt;
+    line-height: 1.6;
+    color: #000;
+    background: #fff;
+    margin: 0;
+    padding: 2cm;
   }
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  #print-content h1 {
+    font-size: 22pt;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 0.4em;
+    page-break-before: avoid;
+    border-bottom: 2px solid #000;
+    padding-bottom: 0.3em;
+  }
+
+  #print-content h2 {
+    font-size: 15pt;
+    font-weight: bold;
+    margin-top: 1.6em;
+    margin-bottom: 0.3em;
+    page-break-after: avoid;
+    border-bottom: 1px solid #999;
+    padding-bottom: 0.2em;
+  }
+
+  #print-content h3 {
+    font-size: 12pt;
+    font-weight: bold;
+    margin-top: 1.2em;
+    margin-bottom: 0.2em;
+    page-break-after: avoid;
+  }
+
+  #print-content h4 {
+    font-size: 11pt;
+    font-weight: bold;
+    margin-top: 1em;
+    margin-bottom: 0.2em;
+  }
+
+  #print-content p {
+    margin-bottom: 0.6em;
+    orphans: 3;
+    widows: 3;
+  }
+
+  #print-content ul, #print-content ol {
+    margin: 0.4em 0 0.6em 1.5em;
+  }
+
+  #print-content li { margin-bottom: 0.2em; }
+
+  #print-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.8em 0;
+    font-size: 10pt;
+    page-break-inside: avoid;
+  }
+
+  #print-content th {
+    border: 1px solid #666;
+    padding: 5px 8px;
+    background: #eee;
+    font-weight: bold;
+    text-align: left;
+  }
+
+  #print-content td {
+    border: 1px solid #999;
+    padding: 4px 8px;
+  }
+
+  #print-content pre, #print-content code {
+    font-family: 'Courier New', monospace;
+    font-size: 9pt;
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    padding: 0.1em 0.3em;
+    border-radius: 2px;
+  }
+
+  #print-content pre {
+    padding: 0.6em 1em;
+    page-break-inside: avoid;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  #print-content pre code {
+    background: none;
+    border: none;
+    padding: 0;
+  }
+
+  #print-content hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 1em 0;
+  }
+
+  #print-content blockquote {
+    border-left: 3px solid #666;
+    margin-left: 0;
+    padding-left: 1em;
+    color: #444;
+    font-style: italic;
+  }
+
+  #print-content .print-header {
+    font-size: 9pt;
+    color: #666;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.4em;
+    margin-bottom: 1.5em;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  @page {
+    margin: 2cm;
+    @bottom-right { content: counter(page); font-size: 9pt; color: #666; }
+  }
 }

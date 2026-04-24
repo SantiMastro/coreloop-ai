@@ -1,0 +1,840 @@
+================================================================
+CORELOOP AI — GENRE KNOWLEDGE PACKS
+Master reference for RAG knowledge base
+Version 1.0
+================================================================
+
+================================================================
+GENRE 01: METROIDVANIA
+================================================================
+
+DEFINITION
+A subgenre of action-adventure games defined by interconnected world
+exploration, ability-gated progression, and the reward of backtracking.
+The player feels increasingly empowered as new abilities open previously
+inaccessible areas. Named after Metroid and Castlevania: Symphony of
+the Night.
+
+CORE FANTASY
+Power through exploration. The world is a puzzle the player's growing
+skillset solves. Every locked door is a promise. Every new ability
+recontextualizes the entire map.
+
+GENRE PILLARS
+- Interconnected world with meaningful backtracking
+- Ability-gated progression (movement and combat)
+- Gradual empowerment arc
+- Exploration rewarded with secrets and upgrades
+- Non-linear feel within a controlled structure
+
+KEY MECHANICS
+- Ability gating: paths blocked until specific abilities are acquired
+- Map system: often sold/found as item, creates exploration tension
+- Save points: intentionally spaced to create risk/reward tension
+- Sequence breaking: advanced players find unintended routes
+- Hidden rooms: reward thorough exploration
+
+PROGRESSION STRUCTURE
+Phase 1: Limited mobility, small accessible world, first ability tease
+Phase 2: First major ability unlocks new zone + backtrack reward
+Phase 3: Combat abilities deepen engagement, world expands
+Phase 4: Movement abilities combine for complex traversal
+Phase 5: Final area requires mastery of full toolkit
+Post-game: Sequence breaking, 100% completion, true ending
+
+ABILITY DESIGN PRINCIPLES
+- First ability should change movement, not just combat
+- Each ability should open 2-3 new zones AND enable 1-2 combat options
+- Abilities should combine interestingly (dash + double jump = air dash)
+- Gating should feel logical, not arbitrary
+- Player should see blocked areas BEFORE getting the ability to pass them
+- Sweet spot: 6-12 major abilities total
+
+LEVEL DESIGN PRINCIPLES
+- Hub-and-spoke structure with interconnections
+- Each zone has distinct visual identity and enemy set
+- Locked doors visible early to create mental notes
+- Shortcuts unlock going forward AND backward
+- Boss rooms mark zone transitions
+- Density: minimum 1 meaningful secret per 5-7 rooms
+
+MAP DESIGN
+- Player map should be discovered progressively
+- Consider selling map as an item (Hollow Knight model)
+- Or give map but hide rooms (Metroid Dread model)
+- Map reveal pacing is a core design lever
+- Interconnections should surprise and delight when discovered
+
+ECONOMY DESIGN
+- Single unified currency (avoid multiple currencies early)
+- Upgrades via currency AND hidden collectibles
+- Health upgrades most impactful, place in significant locations
+- Avoid pay-to-win upgrades — keep power curve tied to abilities
+
+BOSS DESIGN
+- Each boss should require specific abilities to reach (soft gate)
+- Telegraphed attack patterns with clear tell animations
+- 2-3 phases standard, final phase increases aggression
+- Boss placement marks world progression milestones
+- Optional bosses reward exploration
+- Boss abilities should hint at upcoming player abilities
+
+GAME ANALYSES
+
+HOLLOW KNIGHT (Team Cherry, 2017)
+Core loop: Explore → die → lose geo → recover or lose it → get stronger
+Ability gating: Movement abilities (dash, wings, claw) gate zones
+Economy: Geo unified currency + Charms as build customization layer
+Map system: Sold by Cornifer, creates deliberate tension and exploration
+Boss design: Heavily telegraphed, skill expression over stat checks
+Narrative: Environmental, zero handholding, lore in item descriptions
+Atmosphere: Restraint in music and visual density creates dread
+What it does exceptionally: Atmosphere, feel, charm system depth
+Known risks: Late-game pacing drop, Godhome DLC alienates casuals
+Influence: Defined the modern metroidvania template
+
+ORI AND THE BLIND FOREST (Moon Studios, 2015)
+Core loop: Precise platforming → emotional narrative beat → new ability
+Ability gating: Tight, linear, each ability solves immediate problem
+Narrative integration: Emotional beats timed to ability unlocks
+Platforming: High skill ceiling, low entry barrier, forgiving checkpoints
+Combat: Secondary to traversal, intentionally simplified
+What it does exceptionally: Narrative-gameplay integration, visual beauty
+Known risks: Combat feels underdeveloped, limited replayability
+Influence: Proved metroidvania can lead with emotion over challenge
+
+ORI AND THE WILL OF THE WISPS (Moon Studios, 2020)
+Improvements: Added combat depth, spirit shard system (charm equivalent)
+New mechanic: Spirit arcs, Bash evolution, combat abilities
+What it does exceptionally: Evolution of predecessor without losing identity
+Known risks: Slightly bloated ability set compared to original
+
+AXIOM VERGE (Tom Happ, 2015)
+Core loop: Explore → find tool → use tool to glitch environment
+Unique mechanic: Glitch gun to corrupt enemies and environments
+Gating: Tool-based, exploration opens via item discovery
+What it does exceptionally: Unique identity, Metroid spiritual successor
+Known risks: Overwhelming item variety without clear hierarchy
+
+METROID DREAD (Nintendo, 2021)
+Core loop: Explore → avoid EMMI → defeat EMMI → get ability → expand
+Unique mechanic: EMMI zones create fear-based motivation to progress
+Ability gating: Strict sequence, very limited sequence breaking
+Combat depth: Parry system elevates moment-to-moment play
+Pacing: Alternates tension (EMMI) with exploration relief
+What it does exceptionally: Modern pacing in classic structure, combat feel
+Known risks: Limited sequence breaking, less open than older Metroid games
+
+DEAD CELLS (Motion Twin, 2018)
+Hybrid: Roguelite progression loop inside metroidvania world structure
+Ability gating: Unlock via boss cells, persistent across runs
+What it does exceptionally: Replayability without losing genre feel
+Known risks: Late biome difficulty spike alienates casual players
+Influence: Proved roguelite + metroidvania hybrid works at scale
+
+CASTLEVANIA: SYMPHONY OF THE NIGHT (Konami, 1997)
+Historical significance: Named the genre alongside Metroid
+RPG integration: Stats, levels, equipment layered onto exploration
+Ability source: Equipment-based (not just pickup abilities)
+What it does exceptionally: Inverted castle, RPG depth, replayability
+Influence: Defined the RPG-metroidvania hybrid subtype
+
+HOLLOW KNIGHT: SILKSONG (Team Cherry, upcoming)
+Design evolution: Protagonist with more movement options from start
+Crafting system: Resource gathering adds economy layer
+Known from previews: Faster pacing, more combat-forward than original
+
+GENRE PATTERNS & BEST PRACTICES
+- First ability should change movement (not just combat efficiency)
+- Every locked door needs visible hint before key exists
+- Backtracking reward density: min 1 meaningful item per revisit
+- Boss placement should mark zone transitions
+- Map reveal pacing is a core design lever
+- Avoid softlocking: always ensure player can progress
+- Ability count sweet spot: 6-12 major abilities
+- Interconnections: surprise players with shortcuts they didn't expect
+- Dark areas, underwater areas, hot areas = ability gate archetypes
+
+COMMON DESIGN MISTAKES
+- Starting with world map before prototyping movement feel
+- Designing 15+ abilities before testing if 5 work together
+- Copying Hollow Knight difficulty without understanding why it works
+- Underestimating animation requirements (HK has 400+ enemy animations)
+- Making every path feel equally optional (need main path clarity)
+- Backtracking without reward = frustrating, not exploratory
+
+================================================================
+GENRE 02: ROGUELIKE / ROGUELITE
+================================================================
+
+DEFINITION
+Roguelikes: procedurally generated levels, permadeath, turn-based,
+high complexity (Berlin Interpretation). Roguelites: borrow some
+roguelike elements (usually permadeath + procedural generation) but
+add persistent progression between runs.
+
+CORE FANTASY
+Roguelike: Pure skill mastery. Each run identical opportunity, different
+execution. Roguelite: Growing power through failure. Death is progress.
+The player gets stronger even when the character doesn't survive.
+
+GENRE PILLARS
+- Procedural generation (levels, items, enemies)
+- Permadeath (full or modified with persistent meta-progression)
+- Run-based structure with clear beginning/middle/end
+- Build diversity and synergy discovery
+- "Just one more run" engagement loop
+
+KEY MECHANICS
+- Run structure: discrete beginning, escalating middle, climactic end
+- Meta-progression: persistent unlocks between runs (roguelite)
+- Build crafting: item/ability combinations create unique runs
+- Synergies: items that amplify each other exponentially
+- Curses/challenges: voluntary risk/reward modifiers
+- Seed system: optional reproducible runs for sharing/competition
+
+PROGRESSION STRUCTURE (per run)
+Act 1: Establish base build, low-stakes decisions, learn enemy patterns
+Act 2: Build solidifies, synergies emerge, difficulty ramps
+Act 3: Commit to build, boss gauntlet, no more flexibility
+Optional: Extended difficulty modes post-completion (Heat, Ascension)
+
+META-PROGRESSION DESIGN
+- Unlock new starting options (characters, weapons, relics)
+- Permanent stat upgrades (small, don't invalidate skill)
+- Lore/narrative reveals tied to run count
+- New content unlocked by specific achievements
+- Balance: meta should help players learn, not replace skill
+
+BUILD DIVERSITY
+- Target: 20+ viable distinct builds per character/loadout
+- Synergy design: A + B = C (exponential, not additive)
+- Avoid dominant strategies that make all runs feel same
+- Item pools should have clear power tiers but situational value
+- Draft-style decisions (choose 1 of 3) create meaningful choices
+
+PROCEDURAL GENERATION PRINCIPLES
+- Room templates hand-crafted, arrangement procedural
+- Enemy combinations procedural within designed constraints
+- Item drops weighted but randomized
+- Seeded randomness: same seed = same run
+- Difficulty scaling: enemy HP/damage scale with depth
+
+PACING & RUN LENGTH
+- Target run length: 30-60 minutes for completion
+- Short enough to feel like "one more run"
+- Long enough that build investment feels meaningful
+- Checkpoints: mid-run saves for roguelites acceptable
+- Hard checkpoints between acts standard
+
+GAME ANALYSES
+
+HADES (Supergiant Games, 2020)
+Core loop: Die → talk to NPCs → upgrade → run again
+Unique mechanic: Narrative advances through death, not despite it
+Build system: Boons from gods create diverse builds per weapon
+Weapon variety: 6 weapons × 3 aspects = 18 starting configurations
+Pacing: ~30 min runs, tight and purposeful
+Narrative integration: Story told through repeated runs, never repetitive
+What it does exceptionally: Narrative in roguelite, feel, voice acting
+Known risks: Narrative eventually exhausts, late unlocks feel grindy
+Influence: Defined narrative roguelite, proved story works in genre
+
+SLAY THE SPIRE (MegaCrit, 2019)
+Core loop: Draft deck → fight → draft more → boss
+Unique mechanic: Deck-building as core build system
+Build diversity: 3 characters × hundreds of cards = near-infinite builds
+Synergy depth: Cards interact in complex, discoverable ways
+Pacing: ~1 hour runs, deliberate and strategic
+What it does exceptionally: Deck-building depth, synergy design
+Known risks: High variance can feel unfair, learning curve steep
+Influence: Defined deck-building roguelite genre
+
+DEAD CELLS (Motion Twin, 2018)
+Core loop: Run → collect cells → unlock → run with more options
+Unique mechanic: Metroidvania world structure with roguelite runs
+Pacing: Fast, action-focused, ~1 hour runs
+What it does exceptionally: Action feel in roguelite, biome variety
+Known risks: Late game difficulty spike, some builds dominant
+
+ENTER THE GUNGEON (Dodge Roll, 2016)
+Core loop: Run → find synergies → die → unlock → repeat
+Unique mechanic: Bullet hell + roguelite, table flip mechanic
+Item variety: 200+ guns with unique behaviors and synergies
+What it does exceptionally: Item variety, humor, synergy discovery
+Known risks: High difficulty floor, early game very punishing
+
+BINDING OF ISAAC: REBIRTH (Nicalis, 2014)
+Core loop: Run → find items → create broken builds → die to late boss
+Unique mechanic: Item synergies create exponential power (broken builds)
+Content density: Hundreds of items, enemies, rooms, endings
+What it does exceptionally: Synergy depth, content volume, replayability
+Known risks: Extremely high variance, some runs unwinnable by design
+
+RISK OF RAIN 2 (Hopoo Games, 2020)
+Core loop: Run → stack items → become overwhelmingly powerful → obliterate
+Unique mechanic: Time pressure (difficulty scales with time, not depth)
+Item stacking: Same item multiple times = exponential scaling
+3D roguelite: Proved genre works outside 2D
+What it does exceptionally: Power fantasy escalation, 3D design
+Known risks: Late-game performance issues, some items clearly dominant
+
+GENRE PATTERNS & BEST PRACTICES
+- Death should always teach something (enemy tells, build weakness)
+- First run should be completable (or near-completable) for new players
+- Meta-progression should unlock content, not just stats
+- Synergies should be discoverable without a wiki
+- Run length sweet spot: 30-60 minutes
+- End-run bosses should test the specific build built during run
+- Always give 3 choices, never 2 (perceived agency)
+- Curses/challenges: opt-in difficulty for experienced players
+
+COMMON DESIGN MISTAKES
+- Meta-progression that makes skill irrelevant
+- Runs that feel identical (insufficient build diversity)
+- Punishing early game that discourages new players
+- Synergies that require wiki knowledge to discover
+- Run length too long (>90 min feels like commitment, not "one more run")
+
+================================================================
+GENRE 03: ACTION RPG
+================================================================
+
+DEFINITION
+Games combining real-time action combat with RPG progression systems
+(stats, levels, equipment, skills). Player skill and character build
+both contribute to success. Spectrum from action-first (Souls) to
+RPG-first (Diablo).
+
+CORE FANTASY
+Growth through challenge. The player masters combat while their
+character becomes more powerful. Defeating a difficult enemy rewards
+both personal skill and character progression.
+
+GENRE PILLARS
+- Real-time combat with meaningful skill expression
+- Character build customization (stats, skills, equipment)
+- Progression loop: fight → reward → grow → fight harder
+- World/lore exploration
+- Replayability through build diversity
+
+KEY MECHANICS
+- Stat systems: STR, DEX, INT etc. gate playstyles
+- Skill trees: branching progression with meaningful choices
+- Equipment: weapons/armor as build expression
+- Leveling: power curve management
+- Dodge/block: skill-based defense options
+- Status effects: poison, burn, freeze as tactical layer
+
+COMBAT DESIGN SPECTRUM
+Action-first (Souls-like): Stamina management, positioning, parry timing
+Balanced (Hades, Darksiders): Build + skill equally weighted
+RPG-first (Diablo): Build almost entirely determines success
+
+PROGRESSION STRUCTURE
+Early: Learn basic combat, first build decisions, low stakes
+Mid: Build solidifies, harder content unlocks, spec into playstyle
+Late: Endgame systems open (NG+, min-maxing, challenges)
+End: Build optimization, hardest content, community challenge runs
+
+GAME ANALYSES
+
+ELDEN RING (FromSoftware, 2022)
+Build diversity: Hundreds of viable builds across stats
+Open world integration: Exploration rewards build components
+Difficulty: Punishing but fair, skill expression paramount
+What it does exceptionally: Build depth, world design, boss quality
+Known risks: Intimidating entry barrier, some areas poorly balanced
+
+HADES (Supergiant, 2020)
+Already covered in roguelite — exemplary action RPG feel
+Combat feel: Every hit has impact, movement is precise
+Build system: Boon combinations create diverse runs
+
+DIABLO IV (Blizzard, 2023)
+Build-first design: Character build almost entirely determines success
+Endgame loop: Seasonal content, ladder, min-maxing
+What it does exceptionally: Endgame build optimization depth
+Known risks: Seasonal content pace, monetization friction
+
+HOLLOW KNIGHT (combat focus)
+Despite metroidvania classification, exemplary action combat design
+Hit-stop, nail bounce, focus mechanic — all contribute to feel
+Charm system: Build customization within action framework
+
+================================================================
+GENRE 04: PLATFORMER
+================================================================
+
+DEFINITION
+Games centered on precise movement through space — jumping, running,
+navigating obstacles. Spectrum from casual (Mario) to brutally precise
+(Celeste, Super Meat Boy) to 3D exploration (Super Mario 64).
+
+CORE FANTASY
+Mastery of movement. The player's body learns the game's physics.
+Perfect execution feels like flow state.
+
+GENRE PILLARS
+- Tight, responsive controls
+- Escalating movement challenges
+- Clear visual language for hazards and platforms
+- Satisfying feel (coyote time, jump buffering, game feel)
+- Level design that teaches through play
+
+KEY MECHANICS
+- Coyote time: Grace frames after walking off edge before jump locks
+- Jump buffering: Accept jump input slightly before landing
+- Variable jump height: Hold longer = jump higher
+- Air control: Directional influence during jump arc
+- Wall mechanics: Wall jump, wall slide, wall grab
+
+FEEL PRINCIPLES (non-negotiable)
+- Coyote time: 6-8 frames minimum
+- Jump buffer: 6-10 frames minimum
+- Air control: must feel responsive, never floaty unless intentional
+- Landing: squash animation + screen shake (subtle)
+- Death: instant restart or <2 second penalty
+
+LEVEL DESIGN PRINCIPLES
+- Introduce mechanic safely → challenge mechanic → combine mechanics
+- Visual clarity: platforms readable at a glance
+- Hazard language: consistent visual rules (spikes always kill)
+- Difficulty curve: world 1 teaches, world 2 tests, world 3 combines
+- Secrets reward thorough play, never block completion
+
+GAME ANALYSES
+
+CELESTE (Matt Makes Games, 2018)
+Core mechanic: Dash — simple input, deep expression
+Difficulty design: Main path accessible, B-sides brutal, C-sides expert
+Assist mode: Accessibility without compromising design intent
+Narrative integration: Anxiety/mental health through platformer challenge
+What it does exceptionally: Feel, difficulty graduation, accessibility
+Known risks: B/C-sides alienate casual players
+
+SUPER MARIO ODYSSEY (Nintendo, 2017)
+Core mechanic: Cappy — transforms traversal and combat
+Sandbox design: Each kingdom is a playground, not a gauntlet
+Collectible design: Moons everywhere, always something to do
+What it does exceptionally: Joy, creativity, movement variety
+Known risks: Low difficulty floor for experienced players
+
+SUPER MEAT BOY (Team Meat, 2010)
+Core design: Instant death + instant restart = no friction for retrying
+Level length: 8-15 seconds per level intentional
+What it does exceptionally: Retry loop, difficulty escalation, feel
+Known risks: Brutal entry barrier, niche appeal
+
+HOLLOW KNIGHT (platforming focus)
+Precise but forgiving, movement abilities add traversal depth
+Pogo mechanic: Offensive move that doubles as platform tool
+
+================================================================
+GENRE 05: STRATEGY (TBS / RTS / 4X)
+================================================================
+
+DEFINITION
+Games requiring planning, resource management, and tactical/strategic
+decision-making. Turn-Based Strategy (TBS): deliberate decisions.
+Real-Time Strategy (RTS): decisions under time pressure.
+4X: eXplore, eXpand, eXploit, eXterminate — civilization scale.
+
+CORE FANTASY
+TBS: Outsmarting the problem. "I planned this." RTS: Mastery under
+pressure. APM (actions per minute) as skill expression. 4X: Empire
+building, seeing your decisions compound over time.
+
+GAME ANALYSES
+
+INTO THE BREACH (Subset Games, 2018)
+Core innovation: Perfect information — player sees all enemy moves
+Design philosophy: Puzzles, not randomness. Every loss is a mistake.
+What it does exceptionally: Perfect information design, clarity
+Known risks: Can feel too deterministic for some players
+
+CIVILIZATION VI (Firaxis, 2016)
+Core loop: Settle → expand → tech → diplomacy → victory
+District system: City building as spatial puzzle
+What it does exceptionally: "One more turn" compulsion design
+Known risks: Late game slowdown, AI quality
+
+STARCRAFT II (Blizzard, 2010)
+Core design: Three asymmetric races with fundamentally different playstyles
+Micro vs macro: Skill expression at multiple levels simultaneously
+What it does exceptionally: Esports design, asymmetric balance
+Known risks: Extreme skill ceiling barrier for casual players
+
+SLAY THE SPIRE (strategic layer)
+Already covered in roguelite — exceptional strategic decision design
+Card drafting as strategic expression
+
+================================================================
+GENRE 06: SURVIVAL / CRAFTING
+================================================================
+
+DEFINITION
+Players gather resources, craft tools/structures, and manage survival
+needs (hunger, health, temperature) while facing environmental and
+enemy threats. Spectrum from pure survival (The Forest) to
+creative sandbox (Minecraft).
+
+CORE FANTASY
+Taming the wild. Starting with nothing and building something. The
+world is hostile but conquerable through preparation and ingenuity.
+
+GENRE PILLARS
+- Resource gathering and management
+- Crafting progression (tools unlock tools unlock tools)
+- Threat escalation (world gets harder as player gets stronger)
+- Base building as expression and protection
+- Risk/reward tension between safety and exploration
+
+KEY MECHANICS
+- Hunger/thirst/temperature: survival pressure systems
+- Durability: tools break, creating resource demand
+- Day/night cycle: safety vs danger temporal rhythm
+- Tech tree: crafting unlocks more advanced crafting
+- Biome diversity: different zones with different resources and threats
+
+PROGRESSION STRUCTURE
+Early: Immediate survival crisis, first shelter, basic tools
+Mid: Base established, exploration radius expands, specialization
+Late: Advanced base, automation, optional endgame content
+End: Creative expression, challenge runs, community sharing
+
+GAME ANALYSES
+
+MINECRAFT (Mojang, 2011)
+Core loop: Gather → craft → build → explore → gather better
+Creative freedom: Near-infinite expression within survival systems
+What it does exceptionally: Freedom, creativity, child-accessible depth
+Known risks: No clear end goal, some players need direction
+
+DON'T STARVE (Klei Entertainment, 2013)
+Core design: Survival without instruction — discovery through death
+Tone: Dark, whimsical, punishing
+What it does exceptionally: Atmosphere, discovery loop, character variety
+Known risks: High entry barrier, unforgiving for new players
+
+VALHEIM (Iron Gate, 2021)
+Core loop: Survive → boss → unlock biome → survive harder
+Boss-gated progression: Clear goals in open survival
+What it does exceptionally: Boss structure gives direction to survival
+Known risks: Late-game content gaps
+
+================================================================
+GENRE 07: F2P MOBILE
+================================================================
+
+DEFINITION
+Free-to-play games monetized through optional purchases. Success
+measured in retention, session frequency, and lifetime value (LTV).
+Design must balance player enjoyment with monetization touchpoints.
+
+CORE FANTASY (varies by subgenre)
+Progression fantasy: Getting stronger, climbing ranks
+Collection fantasy: Completing sets, owning rare items
+Social fantasy: Status, competition, guild belonging
+Casual fantasy: Simple satisfaction, stress relief
+
+CRITICAL METRICS
+DAU (Daily Active Users): How many play daily
+D1/D7/D30 Retention: % still playing after 1/7/30 days
+Session length: Average time per play session
+Session frequency: How many times per day players return
+ARPU: Average revenue per user
+ARPPU: Average revenue per paying user (usually 2-5% of players)
+LTV: Lifetime value of average player
+
+SESSION DESIGN
+- Session length target: 3-8 minutes (mobile context)
+- Natural session end: energy, lives, waiting timers
+- Re-engagement hooks: push notifications, daily rewards
+- Multiple sessions per day: morning/commute/lunch/evening triggers
+
+RETENTION MECHANICS
+D1 Retention targets: 40%+ is good, 50%+ is great
+Day 1: Instant gratification, clear first win, hook established
+Day 7: Habit forming, social features active, meta loop engaged
+Day 30: Investment sunk, collection/progression deep enough to retain
+
+MONETIZATION DESIGN
+Soft currency: Earned through play, spent on progression
+Hard currency: Purchased with real money, premium items
+Battle Pass: Time-limited progression with free/premium tracks
+Gacha/Loot boxes: Randomized premium pulls (probability disclosure required)
+Direct purchase: Cosmetics, characters, bundles
+Energy/Lives system: Time-gates as monetization touchpoint
+
+ETHICAL DESIGN PRINCIPLES
+- Never make free path feel impossible (predatory)
+- Probability disclosure required for gacha mechanics
+- No targeting minors with aggressive monetization
+- Pay for cosmetics, not power (ideally)
+- Respect player time even when monetizing it
+
+GAME ANALYSES
+
+CLASH ROYALE (Supercell, 2016)
+Core loop: Collect cards → build deck → PvP → earn cards
+Monetization: Chest timers, card packs, pass royale
+What it does exceptionally: Core PvP loop, card collecting compulsion
+Known risks: Pay-to-win perception, chest timer frustration
+
+GENSHIN IMPACT (miHoYo, 2020)
+Core loop: Explore → combat → gacha pull → repeat
+Monetization: Gacha for characters and weapons (5-star pity system)
+What it does exceptionally: Content volume, world quality, character variety
+Known risks: Gacha rates, anniversary reward criticism
+
+CANDY CRUSH SAGA (King, 2012)
+Core loop: Puzzle → fail → lives system → return
+Monetization: Extra moves, lives refills, level skips
+What it does exceptionally: Casual accessibility, infinite content
+Known risks: Predatory difficulty spikes designed to monetize
+
+================================================================
+GENRE 08: NARRATIVE / WALKING SIMULATOR
+================================================================
+
+DEFINITION
+Games where story and atmosphere are primary, mechanics are minimal.
+Player agency expressed through exploration and choice rather than
+combat or skill challenges.
+
+CORE FANTASY
+Inhabiting another world and story. Emotional resonance. The feeling
+of living inside a narrative rather than reading it.
+
+GENRE PILLARS
+- Story and atmosphere as primary experience
+- Environmental storytelling
+- Meaningful player choice (or meaningful lack of choice)
+- Character development and emotional engagement
+- Pacing controlled by player curiosity
+
+GAME ANALYSES
+
+DISCO ELYSIUM (ZA/UM, 2019)
+Core innovation: Skills as internal voices, RPG as dialogue system
+Failure design: Failed skill checks advance story differently
+What it does exceptionally: Writing quality, character, political depth
+Known risks: Requires investment, not for all audiences
+
+WHAT REMAINS OF EDITH FINCH (Giant Sparrow, 2017)
+Core design: Each family member's story told through unique mechanic
+Emotional design: Mechanic reinforces narrative in each vignette
+What it does exceptionally: Emotional impact, mechanical variety
+Known risks: Short (2 hours), minimal replayability
+
+FIREWATCH (Campo Santo, 2016)
+Core design: Relationship building through radio dialogue
+Atmosphere: Wyoming wilderness as emotional backdrop
+What it does exceptionally: Relationship simulation, atmosphere
+Known risks: Ending divisive, limited mechanical depth
+
+================================================================
+GENRE 09: HORROR
+================================================================
+
+DEFINITION
+Games designed to create fear, dread, and tension. Mechanics
+deliberately disempower the player to amplify vulnerability.
+Spectrum from action-horror (Resident Evil) to pure dread (Amnesia).
+
+CORE FANTASY
+Safe fear. The thrill of being scared without real danger.
+The relief of surviving the encounter.
+
+GENRE PILLARS
+- Vulnerability as core design principle
+- Atmosphere and tension over jump scares
+- Sound design as primary fear tool
+- Resource scarcity amplifying stakes
+- Enemy design creating specific psychological fears
+
+FEAR TYPES
+Survival fear: Running low on resources, can I make it?
+Chase fear: Enemy pursuing, nowhere to hide
+Dread: Anticipation of something bad about to happen
+Cosmic horror: Incomprehensibility, loss of sanity
+Body horror: Physical vulnerability, visceral disgust
+
+GAME ANALYSES
+
+RESIDENT EVIL 2 REMAKE (Capcom, 2019)
+Core design: Mr. X as persistent pursuer creates ongoing dread
+Resource management: Ammo scarcity makes every shot meaningful
+What it does exceptionally: Mr. X design, tension through scarcity
+Known risks: Mr. X can become frustrating vs terrifying
+
+AMNESIA: THE DARK DESCENT (Frictional, 2010)
+Core innovation: No combat, sanity system, hiding as core mechanic
+Design principle: Helplessness as fear tool
+What it does exceptionally: Pure dread, sound design
+Known risks: Hiding gameplay can feel passive
+
+OUTLAST (Red Barrels, 2013)
+Core design: Camera as only tool, recording as narrative device
+What it does exceptionally: First-person vulnerability, atmosphere
+Known risks: Jump scare reliance, monster design repetitive
+
+================================================================
+GENRE 10: PUZZLE
+================================================================
+
+DEFINITION
+Games where the primary challenge is solving problems through logic,
+pattern recognition, or creative thinking. Spectrum from casual
+(Tetris) to philosophical (The Witness) to narrative (The Room).
+
+CORE FANTASY
+The "aha" moment. Understanding something that was previously opaque.
+Feeling clever. The satisfaction of a perfect solution.
+
+GENRE PILLARS
+- Fair challenge: solution possible with given information
+- "Aha" moment design: solutions should feel satisfying, not arbitrary
+- Escalating complexity without arbitrary difficulty
+- Clear visual language
+- Respect for player intelligence
+
+PUZZLE DESIGN PRINCIPLES
+- Introduce mechanic → develop mechanic → combine mechanics → subvert
+- Never punish exploration of wrong paths too harshly
+- Solution should feel inevitable in retrospect
+- Avoid pixel hunting and adventure game logic
+- Tutorial puzzles should be beatable by anyone
+
+GAME ANALYSES
+
+THE WITNESS (Thekla, 2016)
+Core design: Environmental puzzles teach their own language
+Discovery: No UI, no tutorial — player discovers rules organically
+What it does exceptionally: Discovery-based learning, density
+Known risks: Can feel obtuse, completion requires extreme dedication
+
+PORTAL 2 (Valve, 2011)
+Core mechanic: Portals create spatial reasoning challenges
+Escalation: Mechanics introduced cleanly, combined brilliantly
+Co-op design: Two-player portal puzzles unique in medium
+What it does exceptionally: Teaching through play, co-op design
+Known risks: Linear structure limits replayability
+
+BABA IS YOU (Hempuli, 2019)
+Core innovation: Rules of game as game objects, player rewrites rules
+What it does exceptionally: Unique mechanic with massive depth
+Known risks: Late puzzles extremely opaque
+
+================================================================
+GENRE 11: POINT AND CLICK / ADVENTURE
+================================================================
+
+DEFINITION
+Games centered on inventory management, dialogue, and puzzle solving
+through item combination and environmental interaction. Classic genre
+(LucasArts era) to modern revival (Thimbleweed Park, Disco Elysium).
+
+CORE FANTASY
+Being the protagonist of a story. Agency through dialogue and choice.
+The satisfaction of solving a narrative puzzle.
+
+GENRE PILLARS
+- Item collection and combination
+- Dialogue trees and character interaction
+- Environmental observation and interaction
+- Narrative progression through puzzle solving
+- World and character richness
+
+PUZZLE DESIGN PRINCIPLES (genre-specific)
+- Item combinations must have logical basis
+- Avoid moon logic: solutions should be guessable without hints
+- Dead ends: classic genre sin — avoid unwinnable states
+- Item inventory should never be overwhelming
+- Hotspot clarity: interactable objects should be visible
+
+GAME ANALYSES
+
+MONKEY ISLAND 2 (LucasArts, 1991)
+Historical significance: Defined adventure game comedy and puzzle design
+SCUMM system: Verb-based interaction model
+What it does exceptionally: Humor, puzzle variety, character
+Known risks: Some moon logic by modern standards
+
+THIMBLEWEED PARK (Terrible Toybox, 2017)
+Design intent: Deliberate throwback to LucasArts golden era
+Multiple protagonists: Puzzle dependencies across characters
+What it does exceptionally: Faithful revival, self-aware humor
+Known risks: Niche appeal, frustrating for modern players unfamiliar with genre
+
+RETURN OF THE OBRA DINN (Lucas Pope, 2018)
+Core innovation: Deduction puzzle — determine fate of 60 crew members
+Mechanic: Moment-of-death vision used to piece together events
+What it does exceptionally: Unique deduction mechanic, atmosphere
+Known risks: Can feel stuck without external hints
+
+================================================================
+GENRE 12: FIGHTING GAMES
+================================================================
+
+DEFINITION
+One-on-one (or team) combat games emphasizing precise inputs, frame
+data, matchup knowledge, and mechanical mastery. Spectrum from
+accessible (Smash Bros) to execution-heavy (Street Fighter 6).
+
+CORE FANTASY
+Mastery as expression. Winning through superior knowledge and
+execution. The opponent as the ultimate challenge.
+
+GENRE PILLARS
+- Precise input execution rewarded
+- Matchup knowledge depth
+- Neutral game: spacing, footsies, read opponent
+- Combo system as skill expression
+- Frame data: invisible but governing layer
+
+KEY CONCEPTS
+- Neutral: Neither player committed, reading and reacting
+- Pressure: Forcing opponent into defensive situations
+- Okizeme: Offensive options on opponent's wakeup
+- Frame advantage: Positive frames after move = can act first
+- Invincibility frames: Safe reversal windows
+- Cancel: Chaining moves by canceling recovery animation
+
+GAME ANALYSES
+
+STREET FIGHTER 6 (Capcom, 2023)
+Drive system: Universal mechanic adding offensive/defensive options
+Modern controls: Accessibility option without removing depth
+What it does exceptionally: Accessibility + depth balance, netcode
+Known risks: Drive rush can feel dominant at high level
+
+GUILTY GEAR STRIVE (Arc System Works, 2021)
+Design philosophy: Simplified inputs, maintained depth through neutral
+Wall break: Momentum shift mechanic adds match structure
+What it does exceptionally: Accessibility, visual quality, netcode
+Known risks: Some feel stripped of series depth
+
+SUPER SMASH BROS ULTIMATE (Nintendo, 2018)
+Platform fighter: Unique geometry, stocks over HP, items optional
+Content volume: 80+ characters, enormous casual appeal
+What it does exceptionally: Content, accessibility spectrum, party game crossover
+Known risks: Competitive vs casual tension in design priorities
+
+================================================================
+END OF GENRE KNOWLEDGE PACKS v1.0
+================================================================
+Genres covered: Metroidvania, Roguelike/Roguelite, Action RPG,
+Platformer, Strategy, Survival/Crafting, F2P Mobile, Narrative,
+Horror, Puzzle, Point and Click, Fighting Games
+
+To be added in future versions:
+- MOBA (League of Legends, Dota 2)
+- Battle Royale (Fortnite, PUBG, Apex)
+- Sports / Racing
+- Idle / Clicker
+- Visual Novel
+- Simulation (city builder, management, life sim)
+- Shooter (FPS, TPS)
+================================================================

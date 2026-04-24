@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes --name coreloop-ai)",
+      "Bash(mkdir -p \"c:/Users/PC/Desktop/CoreLoop AI/tmp-scaffold\")",
+      "Bash(npx create-next-app@latest coreloop-ai --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(node -e \"const v = require\\('voyageai'\\); console.log\\(Object.keys\\(v\\)\\); console.log\\(typeof v.VoyageAIClient\\); console.log\\(typeof v.default\\)\")",
+      "Bash(node -e \"const d=require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\); const p=JSON.parse\\(d\\); console.log\\(JSON.stringify\\({main:p.main,module:p.module,exports:p.exports},null,2\\)\\)\")"
+    ]
+  }
+}
